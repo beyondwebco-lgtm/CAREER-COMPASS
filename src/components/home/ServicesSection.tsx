@@ -18,7 +18,7 @@ export function ServicesSection() {
           />
         </FadeInSection>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {SERVICES.map((service, idx) => (
             <FadeInSection key={service.id} delay={(idx % 4) * 0.04}>
               <ServiceCard service={service} />

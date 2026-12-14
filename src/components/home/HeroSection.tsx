@@ -31,7 +31,7 @@ export function HeroSection() {
           </HeroReveal>
 
           <HeroReveal>
-            <h1 className="mt-5 font-heading text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]">
+            <h1 className="mt-5 font-heading text-[2rem] font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]">
               Your Potential.
               <span className="mt-1 block">Your Passion.</span>
               <span className="mt-1 block text-gold">Your Right Career.</span>
@@ -136,8 +136,8 @@ export function HeroSection() {
               </div>
 
               {/* Floating Credential Card */}
-              <div className="mx-4 mb-4 rounded-2xl border border-gold/30 bg-navy/95 p-4 shadow-xl backdrop-blur-md sm:mx-5 sm:mb-5">
-                <div className="flex items-start justify-between gap-3">
+              <div className="mx-3 mb-3 rounded-2xl border border-gold/30 bg-navy/95 p-4 shadow-xl backdrop-blur-md sm:mx-5 sm:mb-5">
+                <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
                   <div>
                     <p className="font-heading text-base font-bold text-white sm:text-lg">
                       {SITE_CONFIG.consultantName}
@@ -149,7 +149,7 @@ export function HeroSection() {
                       {SITE_CONFIG.primaryDesignation}
                     </p>
                   </div>
-                  <span className="inline-flex shrink-0 items-center rounded-lg bg-gold/15 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-gold">
+                  <span className="inline-flex w-fit shrink-0 items-center rounded-lg bg-gold/15 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-gold">
                     Chittoor, AP
                   </span>
                 </div>

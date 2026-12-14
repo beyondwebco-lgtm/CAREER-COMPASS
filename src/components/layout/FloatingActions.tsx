@@ -40,12 +40,12 @@ export function FloatingActions() {
         aria-label="Quick contact actions"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 px-2 py-2 shadow-[0_-6px_24px_rgba(7,28,61,0.1)] backdrop-blur-md md:hidden"
       >
-        <div className="mx-auto grid max-w-md grid-cols-3 gap-2">
+        <div className="mx-auto grid max-w-md grid-cols-3 gap-1.5 sm:gap-2">
           <a
             href={SITE_CONFIG.phoneHref}
-            className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-surface px-2 py-2 text-xs font-semibold text-navy transition-colors active:bg-slate-200"
+            className="flex min-h-[44px] items-center justify-center gap-1 rounded-xl border border-slate-200 bg-surface px-1.5 py-2 text-[11px] font-semibold text-navy transition-colors active:bg-slate-200 min-[375px]:gap-1.5 min-[375px]:px-2 min-[375px]:text-xs"
           >
-            <Phone className="h-4 w-4 text-royal" aria-hidden="true" />
+            <Phone className="h-3.5 w-3.5 shrink-0 text-royal min-[375px]:h-4 min-[375px]:w-4" aria-hidden="true" />
             <span>Call Now</span>
           </a>
 
@@ -53,18 +53,18 @@ export function FloatingActions() {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#15803D] px-2 py-2 text-xs font-semibold text-white transition-colors active:bg-[#166534]"
+            className="flex min-h-[44px] items-center justify-center gap-1 rounded-xl bg-[#15803D] px-1.5 py-2 text-[11px] font-semibold text-white transition-colors active:bg-[#166534] min-[375px]:gap-1.5 min-[375px]:px-2 min-[375px]:text-xs"
           >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            <MessageCircle className="h-3.5 w-3.5 shrink-0 min-[375px]:h-4 min-[375px]:w-4" aria-hidden="true" />
             <span>WhatsApp</span>
           </a>
 
           <Link
             href="/contact#consultation-form"
-            className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-navy px-2 py-2 text-xs font-semibold text-white transition-colors active:bg-royal"
+            className="flex min-h-[44px] items-center justify-center gap-1 rounded-xl bg-navy px-1.5 py-2 text-[11px] font-semibold text-white transition-colors active:bg-royal min-[375px]:gap-1.5 min-[375px]:px-2 min-[375px]:text-xs"
           >
-            <CalendarCheck className="h-4 w-4 text-gold" aria-hidden="true" />
-            <span className="truncate">Book Now</span>
+            <CalendarCheck className="h-3.5 w-3.5 shrink-0 text-gold min-[375px]:h-4 min-[375px]:w-4" aria-hidden="true" />
+            <span>Book Now</span>
           </Link>
         </div>
       </div>

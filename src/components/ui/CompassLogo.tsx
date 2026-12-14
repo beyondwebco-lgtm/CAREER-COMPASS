@@ -72,10 +72,10 @@ export function CompassLogo({
 
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <CompassMark variant={variant} size={38} />
+      <CompassMark variant={variant} size={34} />
       <span className="flex flex-col leading-none">
         <span
-          className={`font-heading text-base font-extrabold tracking-tight sm:text-lg xl:text-xl ${titleColor}`}
+          className={`font-heading text-[15px] font-extrabold tracking-tight sm:text-lg xl:text-xl ${titleColor}`}
         >
           {brandFirst}{" "}
           <span className={variant === "light" ? "text-gold" : "text-royal"}>
