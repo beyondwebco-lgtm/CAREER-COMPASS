@@ -3,7 +3,8 @@ export type GalleryCategory =
   | "Motivational Programs"
   | "Educational Workshops"
   | "Certifications"
-  | "Promotional Materials";
+  | "Promotional Materials"
+  | "Promotions";
 
 export interface GalleryItem {
   id: string;
@@ -22,6 +23,7 @@ export const ALL_GALLERY_CATEGORIES: GalleryCategory[] = [
   "Educational Workshops",
   "Certifications",
   "Promotional Materials",
+  "Promotions",
 ];
 
 // Only authentic supplied assets are included. Categories with zero supplied photos
@@ -235,5 +237,16 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     width: 1024,
     height: 460,
     alt: "Lakshmi Prasad K S seated with fellow trainers and delegates at a convention",
+  },
+  {
+    id: "promotions-ap-police-exam-guidance",
+    title: "Ap police department Exam guidance training",
+    category: "Promotions",
+    description: "Ap police department Exam guidance training",
+    imageSrc:
+      "/images/gallery/ap-police-department-exam-guidance-training.webp",
+    width: 1024,
+    height: 575,
+    alt: "Ap police department Exam guidance training session led by Lakshmi Prasad K S",
   },
 ];

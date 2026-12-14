@@ -8,7 +8,9 @@ import { FadeInSection } from "@/components/ui/MotionPrimitives";
 
 export function GalleryPreviewSection() {
   const featuredMedia = GALLERY_ITEMS.filter(
-    (item) => item.category === "Promotional Materials"
+    (item) =>
+      item.category === "Promotional Materials" ||
+      item.category === "Promotions"
   );
 
   return (
@@ -35,7 +37,7 @@ export function GalleryPreviewSection() {
         <div className="mt-10">
           <MediaGallery
             items={featuredMedia}
-            showCategoryTabs={false}
+            showCategoryTabs
             gridClassName="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
           />
         </div>
