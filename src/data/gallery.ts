@@ -321,4 +321,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 768,
     alt: "Lakshmi Prasad K S receiving the Best Student motivational trainer award at Hari Hara Kalabhavan Hyderabad",
   },
+  {
+    id: "promo-ashok-kumar-sir-mentor",
+    title: "Pick my career, Ashok Kumar sir, my mentor",
+    category: "Promotional Materials",
+    description: "Pick my career, Ashok Kumar sir, my mentor",
+    imageSrc: "/images/gallery/pick-my-career-ashok-kumar-sir-mentor.webp",
+    width: 1024,
+    height: 575,
+    alt: "Lakshmi Prasad K S with Pick My Career mentor Ashok Kumar sir",
+  },
 ];
