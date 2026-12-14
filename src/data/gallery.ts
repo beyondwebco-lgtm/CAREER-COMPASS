@@ -341,4 +341,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 1024,
     alt: "Lakshmi Prasad K S with Impact International Founder Sri Gampa Nageswar Rao sir",
   },
+  {
+    id: "promo-venu-kalyan-sir",
+    title: "Venu kalyan sir",
+    category: "Promotional Materials",
+    description: "Venu kalyan sir",
+    imageSrc: "/images/gallery/venu-kalyan-sir.webp",
+    width: 1024,
+    height: 768,
+    alt: "Lakshmi Prasad K S shaking hands with Venu Kalyan sir",
+  },
 ];
