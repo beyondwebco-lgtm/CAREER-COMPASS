@@ -299,4 +299,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 576,
     alt: "Lakshmi Prasad K S seated with Sree Padaram sir and fellow educator",
   },
+  {
+    id: "promo-venu-bhagavan-sir",
+    title: "Venu bhagavan sir",
+    category: "Promotional Materials",
+    description: "Venu bhagavan sir",
+    imageSrc: "/images/gallery/venu-bhagavan-sir.webp",
+    width: 768,
+    height: 1024,
+    alt: "Lakshmi Prasad K S with Venu Bhagavan sir holding Saint in a Suit book",
+  },
 ];
