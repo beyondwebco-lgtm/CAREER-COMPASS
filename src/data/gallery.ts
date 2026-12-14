@@ -309,4 +309,16 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 1024,
     alt: "Lakshmi Prasad K S with Venu Bhagavan sir holding Saint in a Suit book",
   },
+  {
+    id: "promo-best-student-motivational-trainer-award-2025",
+    title:
+      "Best Student motivational trainer award @2025 award taken at Hari hara kalabhavan hyderabad",
+    category: "Promotional Materials",
+    description:
+      "Best Student motivational trainer award @2025 award taken at Hari hara kalabhavan hyderabad",
+    imageSrc: "/images/gallery/best-student-motivational-trainer-award-2025.webp",
+    width: 1024,
+    height: 768,
+    alt: "Lakshmi Prasad K S receiving the Best Student motivational trainer award at Hari Hara Kalabhavan Hyderabad",
+  },
 ];
