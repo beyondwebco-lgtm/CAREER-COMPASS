@@ -289,4 +289,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 1024,
     alt: "Lakshmi Prasad K S portrait at ISRO Sullurupeta, Nellore District session",
   },
+  {
+    id: "promo-sree-padaram-sir",
+    title: "Sree Padaram sir",
+    category: "Promotional Materials",
+    description: "Sree Padaram sir",
+    imageSrc: "/images/gallery/sree-padaram-sir.webp",
+    width: 1024,
+    height: 576,
+    alt: "Lakshmi Prasad K S seated with Sree Padaram sir and fellow educator",
+  },
 ];
