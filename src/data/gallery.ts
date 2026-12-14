@@ -351,4 +351,16 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 768,
     alt: "Lakshmi Prasad K S shaking hands with Venu Kalyan sir",
   },
+  {
+    id: "promo-sudheer-sandra-sir-k-thejana",
+    title: "Career Counsellor Sree Sudheer Sandra sir with my kid K Thejana",
+    category: "Promotional Materials",
+    description:
+      "Career Counsellor Sree Sudheer Sandra sir with my kid K Thejana",
+    imageSrc:
+      "/images/gallery/career-counsellor-sudheer-sandra-sir-k-thejana.webp",
+    width: 768,
+    height: 1024,
+    alt: "Lakshmi Prasad K S with Career Counsellor Sree Sudheer Sandra sir and K Thejana",
+  },
 ];
