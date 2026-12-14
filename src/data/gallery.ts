@@ -331,4 +331,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 575,
     alt: "Lakshmi Prasad K S with Pick My Career mentor Ashok Kumar sir",
   },
+  {
+    id: "promo-impact-founder-gampa-nageswar-rao-2024",
+    title: "Impact International Founder Sri Gampa Nageswar rao sir",
+    category: "Promotional Materials",
+    description: "With Best Career Counsellor at @2024",
+    imageSrc: "/images/gallery/impact-founder-gampa-nageswar-rao-2024.webp",
+    width: 768,
+    height: 1024,
+    alt: "Lakshmi Prasad K S with Impact International Founder Sri Gampa Nageswar Rao sir",
+  },
 ];
