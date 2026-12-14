@@ -86,7 +86,12 @@ export function Header() {
           href="/"
           className="shrink-0 rounded-lg py-1 focus-visible:outline-2 focus-visible:outline-gold"
         >
-          <CompassLogo variant="dark" showTagline />
+          <CompassLogo
+            variant="dark"
+            brandFirst="Career"
+            brandAccent="Compass"
+            showTagline
+          />
         </Link>
 
         {/* Desktop Navigation — strictly single line */}

@@ -4,6 +4,8 @@ import { SITE_CONFIG } from "@/data/site";
 interface CompassLogoProps {
   variant?: "dark" | "light";
   showTagline?: boolean;
+  brandFirst?: string;
+  brandAccent?: string;
   className?: string;
 }
 
@@ -60,6 +62,8 @@ export function CompassMark({
 export function CompassLogo({
   variant = "dark",
   showTagline = false,
+  brandFirst = SITE_CONFIG.brandShortFirst,
+  brandAccent = SITE_CONFIG.brandShortAccent,
   className = "",
 }: CompassLogoProps) {
   const titleColor = variant === "light" ? "text-white" : "text-navy";
@@ -73,9 +77,9 @@ export function CompassLogo({
         <span
           className={`font-heading text-base font-extrabold tracking-tight sm:text-lg xl:text-xl ${titleColor}`}
         >
-          {SITE_CONFIG.brandShortFirst}{" "}
+          {brandFirst}{" "}
           <span className={variant === "light" ? "text-gold" : "text-royal"}>
-            {SITE_CONFIG.brandShortAccent}
+            {brandAccent}
           </span>
         </span>
         {showTagline && (
