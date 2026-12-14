@@ -373,4 +373,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 768,
     alt: "Lakshmi Prasad K S with Balalatha madam",
   },
+  {
+    id: "promo-sessions-knr-school-kurnool",
+    title: "Sessions at KNR school Kurnool",
+    category: "Promotional Materials",
+    description: "Sessions at KNR school Kurnool",
+    imageSrc: "/images/gallery/sessions-at-knr-school-kurnool.webp",
+    width: 1024,
+    height: 575,
+    alt: "Lakshmi Prasad K S conducting a session at KNR School in Kurnool",
+  },
 ];
