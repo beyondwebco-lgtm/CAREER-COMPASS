@@ -383,4 +383,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 575,
     alt: "Lakshmi Prasad K S conducting a session at KNR School in Kurnool",
   },
+  {
+    id: "promo-sree-lakshmi-institute-kurnool",
+    title: "Sree Lakshmi Institute Kurnool",
+    category: "Promotional Materials",
+    description: "Sree Lakshmi Institute Kurnool",
+    imageSrc: "/images/gallery/sree-lakshmi-institute-kurnool.webp",
+    width: 576,
+    height: 1024,
+    alt: "Lakshmi Prasad K S speaking to students at Sree Lakshmi Institute in Kurnool",
+  },
 ];
