@@ -363,4 +363,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 1024,
     alt: "Lakshmi Prasad K S with Career Counsellor Sree Sudheer Sandra sir and K Thejana",
   },
+  {
+    id: "promo-balalatha-madam",
+    title: "Balalatha madam",
+    category: "Promotional Materials",
+    description: "Balalatha madam",
+    imageSrc: "/images/gallery/balalatha-madam.webp",
+    width: 1024,
+    height: 768,
+    alt: "Lakshmi Prasad K S with Balalatha madam",
+  },
 ];
