@@ -88,8 +88,8 @@ export function Header() {
         >
           <CompassLogo
             variant="dark"
-            brandFirst="Career"
-            brandAccent="Compass"
+            brandFirst="CAREER"
+            brandAccent="COMPASS"
             showTagline
           />
         </Link>
