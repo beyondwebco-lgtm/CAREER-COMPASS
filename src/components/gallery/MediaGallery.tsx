@@ -13,12 +13,23 @@ import {
   ALL_GALLERY_CATEGORIES,
   GALLERY_ITEMS,
   type GalleryCategory,
+  type GalleryItem,
 } from "@/data/gallery";
 
-export function MediaGallery() {
+interface MediaGalleryProps {
+  items?: GalleryItem[];
+  showCategoryTabs?: boolean;
+  gridClassName?: string;
+}
+
+export function MediaGallery({
+  items = GALLERY_ITEMS,
+  showCategoryTabs = true,
+  gridClassName = "grid gap-6 sm:grid-cols-2 lg:grid-cols-3",
+}: MediaGalleryProps) {
   // Only expose categories that have actual supplied assets
   const activeCategories = ALL_GALLERY_CATEGORIES.filter((cat) =>
-    GALLERY_ITEMS.some((item) => item.category === cat)
+    items.some((item) => item.category === cat)
   );
 
   const [selectedCategory, setSelectedCategory] = useState<
@@ -28,8 +39,8 @@ export function MediaGallery() {
 
   const filteredItems =
     selectedCategory === "All"
-      ? GALLERY_ITEMS
-      : GALLERY_ITEMS.filter((item) => item.category === selectedCategory);
+      ? items
+      : items.filter((item) => item.category === selectedCategory);
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
@@ -64,55 +75,57 @@ export function MediaGallery() {
   return (
     <div>
       {/* Category Filter Pills (non-empty categories only) */}
-      <div
-        role="tablist"
-        aria-label="Filter gallery by category"
-        className="mb-8 flex flex-wrap gap-2"
-      >
-        <button
-          type="button"
-          role="tab"
-          aria-selected={selectedCategory === "All"}
-          onClick={() => {
-            setSelectedCategory("All");
-            setActiveIndex(null);
-          }}
-          className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
-            selectedCategory === "All"
-              ? "bg-navy text-white shadow-sm"
-              : "border border-slate-200 bg-white text-navy hover:bg-surface"
-          }`}
+      {showCategoryTabs && activeCategories.length > 0 && (
+        <div
+          role="tablist"
+          aria-label="Filter gallery by category"
+          className="mb-8 flex flex-wrap gap-2"
         >
-          All ({GALLERY_ITEMS.length})
-        </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedCategory === "All"}
+            onClick={() => {
+              setSelectedCategory("All");
+              setActiveIndex(null);
+            }}
+            className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+              selectedCategory === "All"
+                ? "bg-navy text-white shadow-sm"
+                : "border border-slate-200 bg-white text-navy hover:bg-surface"
+            }`}
+          >
+            All ({items.length})
+          </button>
 
-        {activeCategories.map((cat) => {
-          const count = GALLERY_ITEMS.filter((i) => i.category === cat).length;
-          const active = selectedCategory === cat;
-          return (
-            <button
-              key={cat}
-              type="button"
-              role="tab"
-              aria-selected={active}
-              onClick={() => {
-                setSelectedCategory(cat);
-                setActiveIndex(null);
-              }}
-              className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
-                active
-                  ? "bg-navy text-white shadow-sm"
-                  : "border border-slate-200 bg-white text-navy hover:bg-surface"
-              }`}
-            >
-              {cat} ({count})
-            </button>
-          );
-        })}
-      </div>
+          {activeCategories.map((cat) => {
+            const count = items.filter((i) => i.category === cat).length;
+            const active = selectedCategory === cat;
+            return (
+              <button
+                key={cat}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => {
+                  setSelectedCategory(cat);
+                  setActiveIndex(null);
+                }}
+                className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+                  active
+                    ? "bg-navy text-white shadow-sm"
+                    : "border border-slate-200 bg-white text-navy hover:bg-surface"
+                }`}
+              >
+                {cat} ({count})
+              </button>
+            );
+          })}
+        </div>
+      )}
 
       {/* Responsive Media Grid */}
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className={gridClassName}>
         {filteredItems.map((item, idx) => (
           <article
             key={item.id}

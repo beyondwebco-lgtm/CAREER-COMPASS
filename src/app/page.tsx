@@ -8,6 +8,7 @@ import { ProcessSection } from "@/components/home/ProcessSection";
 import { WhyChooseSection } from "@/components/home/WhyChooseSection";
 import { CertificationsPreviewSection } from "@/components/home/CertificationsPreviewSection";
 import { SpeakingWorkshopsSection } from "@/components/home/SpeakingWorkshopsSection";
+import { GalleryPreviewSection } from "@/components/home/GalleryPreviewSection";
 import { MissionVisionSection } from "@/components/home/MissionVisionSection";
 import { SocialMediaSection } from "@/components/home/SocialMediaSection";
 import { FaqSection } from "@/components/home/FaqSection";
@@ -40,6 +41,7 @@ export default function HomePage() {
       <WhyChooseSection />
       <CertificationsPreviewSection />
       <SpeakingWorkshopsSection />
+      <GalleryPreviewSection />
       <MissionVisionSection />
       <SocialMediaSection />
       <FaqSection />
