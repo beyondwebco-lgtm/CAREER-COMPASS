@@ -126,15 +126,4 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 408,
     alt: "Career Compass horizontal brand banner with compass emblem and service highlights",
   },
-  {
-    id: "promo-teachers-day",
-    title: "Teachers' Day Tribute Poster",
-    category: "Promotional Materials",
-    description:
-      "Teachers' Day tribute poster featuring Lakshmi Prasad K S, Motivational Speaker and Pick My Career Consultant.",
-    imageSrc: "/images/gallery/teachers-day-poster-lakshmi-prasad-ks.webp",
-    width: 682,
-    height: 1024,
-    alt: "Happy Teachers Day promotional poster featuring Lakshmi Prasad K S",
-  },
 ];
