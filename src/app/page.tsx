@@ -3,7 +3,6 @@ import { HeroSection } from "@/components/home/HeroSection";
 import { AboutConsultantSection } from "@/components/home/AboutConsultantSection";
 import { ServicesSection } from "@/components/home/ServicesSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
-import { GalleryPreviewSection } from "@/components/home/GalleryPreviewSection";
 import { FaqSection } from "@/components/home/FaqSection";
 import { ConsultationSection } from "@/components/home/ConsultationSection";
 import { createPageMetadata } from "@/lib/seo";
@@ -29,7 +28,6 @@ export default function HomePage() {
       <AboutConsultantSection />
       <ServicesSection />
       <ProcessSection />
-      <GalleryPreviewSection />
       <FaqSection />
       <ConsultationSection />
     </>

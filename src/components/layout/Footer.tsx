@@ -11,7 +11,6 @@ export function Footer() {
     { label: "Services", href: "/services" },
     { label: "Certifications", href: "/certifications" },
     { label: "Workshops", href: "/workshops" },
-    { label: "Gallery", href: "/gallery" },
     { label: "Contact", href: "/contact" },
   ];
 
