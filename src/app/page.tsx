@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
-import { AudienceSection } from "@/components/home/AudienceSection";
 import { AboutConsultantSection } from "@/components/home/AboutConsultantSection";
 import { ServicesSection } from "@/components/home/ServicesSection";
-import { PathwaysSection } from "@/components/home/PathwaysSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
-import { CertificationsPreviewSection } from "@/components/home/CertificationsPreviewSection";
-import { SpeakingWorkshopsSection } from "@/components/home/SpeakingWorkshopsSection";
 import { GalleryPreviewSection } from "@/components/home/GalleryPreviewSection";
 import { FaqSection } from "@/components/home/FaqSection";
 import { ConsultationSection } from "@/components/home/ConsultationSection";
@@ -30,13 +26,9 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <AudienceSection />
       <AboutConsultantSection />
       <ServicesSection />
-      <PathwaysSection />
       <ProcessSection />
-      <CertificationsPreviewSection />
-      <SpeakingWorkshopsSection />
       <GalleryPreviewSection />
       <FaqSection />
       <ConsultationSection />
