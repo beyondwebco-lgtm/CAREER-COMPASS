@@ -44,9 +44,9 @@ export default function AboutPage() {
       {/* Profile & Story */}
       <section className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-start gap-12 lg:grid-cols-12">
+          <div className="grid items-start gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-b from-surface to-slate-100 pt-8 shadow-lg shadow-navy/5">
+              <div className="overflow-hidden rounded-xl border border-slate-200/80 bg-slate-50/70 pt-6">
                 <div className="flex justify-center px-6">
                   <Image
                     src="/images/consultant/lakshmi-prasad-portrait.webp"
@@ -54,17 +54,17 @@ export default function AboutPage() {
                     width={460}
                     height={511}
                     priority
-                    className="h-auto w-full max-w-[350px] object-contain"
+                    className="h-auto w-full max-w-[320px] object-contain"
                   />
                 </div>
-                <div className="border-t border-slate-200 bg-white p-6">
-                  <h2 className="font-heading text-xl font-extrabold text-navy">
+                <div className="border-t border-slate-200 bg-white p-5">
+                  <h2 className="font-heading text-lg font-bold text-navy">
                     {SITE_CONFIG.consultantName}
                   </h2>
-                  <p className="mt-1 text-sm font-semibold text-royal">
+                  <p className="mt-0.5 text-sm font-semibold text-royal">
                     {SITE_CONFIG.qualifications}
                   </p>
-                  <p className="mt-1 text-xs font-medium text-muted">
+                  <p className="mt-1 text-xs text-muted">
                     {SITE_CONFIG.primaryDesignation}
                   </p>
                   <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-muted">

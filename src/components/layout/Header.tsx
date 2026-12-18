@@ -80,8 +80,8 @@ export function Header() {
     pathname === "/parent-awareness";
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
-      <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 border-b border-slate-200/70 bg-white/95 backdrop-blur-sm">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           className="shrink-0 rounded-lg py-1 focus-visible:outline-2 focus-visible:outline-gold"
@@ -195,7 +195,7 @@ export function Header() {
 
           <Link
             href="/contact#consultation-form"
-            className="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl bg-navy px-3.5 py-2.5 text-[13px] font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-royal xl:ml-2 xl:gap-2 xl:px-5 xl:text-sm"
+            className="ml-2 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-navy px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-royal xl:px-4 xl:text-sm"
           >
             <CalendarCheck className="h-4 w-4 text-gold" aria-hidden="true" />
             Book a Consultation

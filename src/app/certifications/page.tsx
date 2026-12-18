@@ -33,11 +33,11 @@ export default function CertificationsPage() {
         description="Explore verified certificates across career consultancy, career guidance training, educator workshops, and ongoing professional development. Click any certificate for full-screen zoom or view the original PDF where available."
       />
 
-      <section className="bg-surface py-16 sm:py-20">
+      <section className="bg-slate-50/60 py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <CertificationGallery items={CERTIFICATIONS} showAllDetails />
 
-          <div className="mt-12 rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-xs sm:p-8">
+          <div className="mt-10 rounded-xl border border-slate-200/80 bg-white p-6 text-center sm:p-8">
             <h2 className="font-heading text-xl font-bold text-navy sm:text-2xl">
               Looking for Certified Career Guidance?
             </h2>

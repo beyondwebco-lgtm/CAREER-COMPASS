@@ -6,7 +6,6 @@ import { AnimatePresence, m } from "motion/react";
 import {
   ChevronLeft,
   ChevronRight,
-  Maximize2,
   X,
 } from "lucide-react";
 import {
@@ -89,10 +88,10 @@ export function MediaGallery({
               setSelectedCategory("All");
               setActiveIndex(null);
             }}
-            className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+            className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors sm:text-sm ${
               selectedCategory === "All"
-                ? "bg-navy text-white shadow-sm"
-                : "border border-slate-200 bg-white text-navy hover:bg-surface"
+                ? "bg-navy text-white"
+                : "border border-slate-200 bg-white text-muted hover:border-slate-300 hover:text-navy"
             }`}
           >
             All ({items.length})
@@ -111,10 +110,10 @@ export function MediaGallery({
                   setSelectedCategory(cat);
                   setActiveIndex(null);
                 }}
-                className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+                className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors sm:text-sm ${
                   active
-                    ? "bg-navy text-white shadow-sm"
-                    : "border border-slate-200 bg-white text-navy hover:bg-surface"
+                    ? "bg-navy text-white"
+                    : "border border-slate-200 bg-white text-muted hover:border-slate-300 hover:text-navy"
                 }`}
               >
                 {cat} ({count})
@@ -129,38 +128,34 @@ export function MediaGallery({
         {filteredItems.map((item, idx) => (
           <article
             key={item.id}
-            className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-royal/30 hover:shadow-xl hover:shadow-navy/10"
+            className="group flex flex-col overflow-hidden rounded-xl border border-slate-200/80 bg-white transition-colors hover:border-slate-300"
           >
             <button
               type="button"
               onClick={() => setActiveIndex(idx)}
               aria-label={`Open full-screen view of ${item.title}`}
-              className="relative flex aspect-[4/3] items-center justify-center overflow-hidden border-b border-slate-100 bg-surface p-3"
+              className="relative flex aspect-[4/3] cursor-zoom-in items-center justify-center overflow-hidden border-b border-slate-100 bg-slate-50/70 p-2.5"
             >
               <Image
                 src={item.imageSrc}
                 alt={item.alt}
                 width={item.width}
                 height={item.height}
-                className="max-h-full max-w-full rounded-lg object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                className="max-h-full max-w-full rounded-md object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                 loading="lazy"
               />
-              <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-lg bg-navy/90 px-2.5 py-1.5 text-[11px] font-semibold text-white shadow-sm">
-                <Maximize2 className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-                View
-              </span>
             </button>
 
-            <div className="flex flex-1 flex-col p-5">
-              <span className="inline-block w-fit rounded-full bg-surface px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-royal">
-                {item.category}
-              </span>
-              <h3 className="mt-2.5 font-heading text-base font-bold text-navy sm:text-lg">
+            <div className="px-4 py-3.5">
+              <h3 className="font-heading text-sm font-semibold leading-snug text-navy sm:text-base">
                 {item.title}
               </h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted">
-                {item.description}
-              </p>
+              {item.description &&
+                item.description.trim() !== item.title.trim() && (
+                  <p className="mt-1 text-xs leading-relaxed text-muted sm:text-sm">
+                    {item.description}
+                  </p>
+                )}
             </div>
           </article>
         ))}

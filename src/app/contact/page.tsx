@@ -42,7 +42,7 @@ export default function ContactPage() {
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
             {/* Contact Details Column */}
             <div className="space-y-6 lg:col-span-5">
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+              <div className="rounded-xl border border-slate-200/80 bg-white p-6 sm:p-7">
                 <p className="text-xs font-bold uppercase tracking-wider text-royal">
                   Consultancy Details
                 </p>
@@ -136,7 +136,7 @@ export default function ContactPage() {
               </div>
 
               {/* Social Links Card */}
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="rounded-xl border border-slate-200/80 bg-white p-6">
                 <h3 className="font-heading text-lg font-bold text-navy">
                   Social Profiles
                 </h3>

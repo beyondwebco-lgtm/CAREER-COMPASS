@@ -47,7 +47,7 @@ export default function ServicesPage() {
         description="Structured guidance supporting students after Class 10 and Intermediate, parents, working professionals, and educational institutions across Chittoor and Andhra Pradesh."
       />
 
-      <section className="bg-surface py-16 sm:py-20">
+      <section className="border-b border-slate-100 bg-slate-50/60 py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Primary Services"
@@ -55,21 +55,19 @@ export default function ServicesPage() {
             description="Select any service below to explore detailed benefits, pathways, FAQs, or send a direct WhatsApp enquiry."
           />
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {allServices.map((service) => (
               <article
                 id={service.id}
                 key={service.id}
-                className="flex scroll-mt-24 flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:border-royal/35 hover:shadow-lg"
+                className="flex scroll-mt-24 flex-col rounded-xl border border-slate-200/80 bg-white p-5 transition-colors hover:border-slate-300 sm:p-6"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-surface text-royal">
-                  <DynamicIcon name={service.iconName} className="h-6 w-6" />
-                </div>
+                <DynamicIcon name={service.iconName} className="h-5 w-5 text-royal" />
 
-                <h2 className="mt-5 font-heading text-xl font-bold text-navy">
+                <h2 className="mt-4 font-heading text-lg font-bold text-navy sm:text-xl">
                   {service.title}
                 </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-muted">
+                <p className="mt-2 text-sm leading-relaxed text-muted">
                   {service.longDescription}
                 </p>
 
@@ -88,28 +86,28 @@ export default function ServicesPage() {
                   ))}
                 </ul>
 
-                <div className="mt-6 flex items-center justify-between gap-3 border-t border-slate-100 pt-4">
+                <div className="mt-5 flex items-center justify-between gap-3 border-t border-slate-100 pt-3.5">
                   <Link
                     href={service.learnMoreHref}
-                    className="inline-flex items-center gap-1 text-sm font-bold text-royal hover:text-navy"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-royal hover:text-navy sm:text-sm"
                   >
                     <span>
                       Explore Details
                       <span className="sr-only"> for {service.title}</span>
                     </span>
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                   <a
                     href={buildQuickWhatsAppUrl(service.title)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-navy px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-royal"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-navy hover:text-royal"
                   >
                     <MessageCircle
-                      className="h-3.5 w-3.5 text-gold"
+                      className="h-3.5 w-3.5 text-[#15803D]"
                       aria-hidden="true"
                     />
-                    Enquire Now
+                    Enquire
                   </a>
                 </div>
               </article>

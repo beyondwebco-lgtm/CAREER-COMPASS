@@ -7,30 +7,31 @@ import { buildQuickWhatsAppUrl } from "@/lib/whatsapp";
 
 export function ServiceCard({ service }: { service: ServiceItem }) {
   return (
-    <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-royal/35 hover:shadow-xl hover:shadow-navy/10">
-      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-surface text-royal transition-colors group-hover:bg-navy group-hover:text-gold">
-        <DynamicIcon name={service.iconName} className="h-6 w-6" />
-      </div>
+    <article className="group flex h-full flex-col rounded-xl border border-slate-200/80 bg-white p-5 transition-colors hover:border-slate-300">
+      <DynamicIcon
+        name={service.iconName}
+        className="h-5 w-5 text-royal"
+      />
 
-      <h3 className="mt-5 font-heading text-xl font-bold text-navy">
+      <h3 className="mt-4 font-heading text-base font-bold text-navy sm:text-lg">
         {service.title}
       </h3>
 
-      <p className="mt-2.5 flex-1 text-sm leading-relaxed text-muted">
+      <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
         {service.shortDescription}
       </p>
 
-      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
+      <div className="mt-5 flex items-center justify-between gap-3 border-t border-slate-100 pt-3.5">
         <Link
           href={service.learnMoreHref}
-          className="inline-flex items-center gap-1.5 text-sm font-bold text-royal transition-colors hover:text-navy"
+          className="inline-flex items-center gap-1 text-xs font-semibold text-royal transition-colors hover:text-navy sm:text-sm"
         >
           <span>
             Learn More
             <span className="sr-only"> about {service.title}</span>
           </span>
           <ArrowRight
-            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+            className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
             aria-hidden="true"
           />
         </Link>
@@ -39,10 +40,10 @@ export function ServiceCard({ service }: { service: ServiceItem }) {
           href={buildQuickWhatsAppUrl(service.title)}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 rounded-lg bg-navy px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-royal"
+          className="inline-flex items-center gap-1 text-xs font-semibold text-navy transition-colors hover:text-royal"
         >
-          <MessageCircle className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-          Enquire Now
+          <MessageCircle className="h-3.5 w-3.5 text-[#15803D]" aria-hidden="true" />
+          Enquire
         </a>
       </div>
     </article>

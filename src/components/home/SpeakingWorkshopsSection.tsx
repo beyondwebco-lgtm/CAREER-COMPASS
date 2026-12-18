@@ -3,20 +3,9 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, m } from "motion/react";
-import { ArrowRight, CheckCircle2, Mic, X } from "lucide-react";
+import { ArrowRight, Mic, X } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { WorkshopEnquiryForm } from "@/components/forms/WorkshopEnquiryForm";
-
-const PROGRAM_HIGHLIGHTS = [
-  "Student motivational sessions",
-  "Career awareness programs",
-  "School and college workshops",
-  "Parent awareness sessions",
-  "Science awareness programs",
-  "Teacher development workshops",
-  "Confidence-building sessions",
-  "Educational planning discussions",
-];
 
 export function SpeakingWorkshopsSection() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -36,58 +25,34 @@ export function SpeakingWorkshopsSection() {
   }, [modalOpen]);
 
   return (
-    <section className="bg-surface py-16 sm:py-20 lg:py-24">
+    <section className="border-b border-slate-100 bg-white py-12 sm:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 shadow-lg shadow-navy/5 sm:p-10 lg:p-12">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <SectionHeading
-                eyebrow="Speaking & Training"
-                title="Inspiring Minds. Empowering Futures."
-                description="Pick My Career & Career Compass aim to empower learners and educational communities through meaningful conversations, practical guidance and motivational learning experiences."
-                align="left"
-              />
+        <div className="flex flex-col justify-between gap-6 rounded-xl border border-slate-200/80 bg-slate-50/50 p-6 sm:p-8 lg:flex-row lg:items-center">
+          <div className="max-w-2xl">
+            <SectionHeading
+              eyebrow="Speaking & Workshops"
+              title="Inspiring Minds. Empowering Futures."
+              description="Student motivational sessions, career awareness seminars, parent talks, and educator training programmes for schools and colleges."
+              align="left"
+            />
+          </div>
 
-              <div className="mt-8 flex flex-wrap gap-3.5">
-                <button
-                  type="button"
-                  onClick={() => setModalOpen(true)}
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-navy px-6 py-3 text-sm font-bold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-royal"
-                >
-                  <Mic className="h-4 w-4 text-gold" aria-hidden="true" />
-                  Invite Lakshmi Prasad for a Session
-                </button>
-                <Link
-                  href="/workshops"
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-navy transition-colors hover:border-royal hover:bg-surface"
-                >
-                  Explore Workshops
-                  <ArrowRight className="h-4 w-4 text-royal" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="rounded-2xl border border-slate-200 bg-surface p-6">
-                <h3 className="font-heading text-base font-bold uppercase tracking-wider text-navy">
-                  Program Formats
-                </h3>
-                <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
-                  {PROGRAM_HIGHLIGHTS.map((item) => (
-                    <li
-                      key={item}
-                      className="flex items-center gap-2.5 text-sm font-medium text-ink"
-                    >
-                      <CheckCircle2
-                        className="h-4 w-4 shrink-0 text-royal"
-                        aria-hidden="true"
-                      />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => setModalOpen(true)}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-navy px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-royal"
+            >
+              <Mic className="h-4 w-4 text-gold" aria-hidden="true" />
+              Invite for a Session
+            </button>
+            <Link
+              href="/workshops"
+              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-navy transition-colors hover:border-slate-400"
+            >
+              <span>Explore Workshops</span>
+              <ArrowRight className="h-4 w-4 text-royal" aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </div>
@@ -118,7 +83,7 @@ export function SpeakingWorkshopsSection() {
                 type="button"
                 onClick={() => setModalOpen(false)}
                 aria-label="Close workshop invitation form"
-                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-navy shadow-sm transition-colors hover:bg-surface"
+                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-navy transition-colors hover:bg-slate-50"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>

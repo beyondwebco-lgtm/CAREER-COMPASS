@@ -20,25 +20,19 @@ export function SectionHeading({
 
   return (
     <div
-      className={`${isCenter ? "mx-auto max-w-3xl text-center" : "max-w-3xl text-left"}`}
+      className={`${isCenter ? "mx-auto max-w-2xl text-center" : "max-w-2xl text-left"}`}
     >
       {eyebrow && (
         <p
-          className={`inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] ${
+          className={`text-[11px] font-semibold uppercase tracking-[0.18em] ${
             isDark ? "text-gold" : "text-royal"
           }`}
         >
-          <span
-            className={`inline-block h-1.5 w-1.5 rounded-full ${
-              isDark ? "bg-gold" : "bg-gold"
-            }`}
-            aria-hidden="true"
-          />
           {eyebrow}
         </p>
       )}
       <h2
-        className={`mt-2.5 font-heading text-3xl font-extrabold tracking-tight sm:text-4xl ${
+        className={`mt-2 font-heading text-2xl font-bold tracking-tight sm:text-3xl ${
           isDark ? "text-white" : "text-navy"
         }`}
       >
@@ -46,7 +40,7 @@ export function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-4 text-base leading-relaxed sm:text-lg ${
+          className={`mt-3 text-sm leading-relaxed sm:text-base ${
             isDark ? "text-slate-300" : "text-muted"
           }`}
         >

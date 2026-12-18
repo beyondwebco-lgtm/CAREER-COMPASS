@@ -92,14 +92,14 @@ export function ConsultationEnquiryForm({
   }
 
   const inputBase =
-    "mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-ink placeholder:text-slate-400 transition-colors focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/15";
+    "mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 transition-colors focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/15";
 
   return (
     <form
       onSubmit={handleSubmit}
       noValidate
-      className={`rounded-2xl border border-slate-200 bg-white shadow-lg shadow-navy/5 ${
-        compact ? "p-6 sm:p-7" : "p-6 sm:p-9"
+      className={`rounded-xl border border-slate-200 bg-white ${
+        compact ? "p-5 sm:p-6" : "p-6 sm:p-8"
       }`}
     >
       <div className="mb-6 border-b border-slate-100 pb-4">
@@ -149,7 +149,7 @@ export function ConsultationEnquiryForm({
             Mobile Number (10-digit) <span className="text-red-600">*</span>
           </label>
           <div className="relative mt-1.5 flex">
-            <span className="inline-flex items-center rounded-l-xl border border-r-0 border-slate-300 bg-surface px-3 text-sm font-semibold text-navy">
+            <span className="inline-flex items-center rounded-l-lg border border-r-0 border-slate-300 bg-slate-50 px-3 text-sm font-semibold text-navy">
               +91
             </span>
             <input
@@ -161,7 +161,7 @@ export function ConsultationEnquiryForm({
               onChange={(e) => setMobileNumber(e.target.value)}
               placeholder="98851 30286"
               aria-invalid={Boolean(errors.mobileNumber)}
-              className="w-full rounded-r-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-ink placeholder:text-slate-400 transition-colors focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/15"
+              className="w-full rounded-r-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 transition-colors focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/15"
             />
           </div>
           {errors.mobileNumber && (
@@ -319,9 +319,9 @@ export function ConsultationEnquiryForm({
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <button
           type="submit"
-          className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#15803D] px-6 py-3 text-sm font-bold text-white shadow-md shadow-emerald-950/15 transition-all hover:-translate-y-0.5 hover:bg-[#166534] sm:w-auto"
+          className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-[#15803D] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#166534] sm:w-auto"
         >
-          <MessageCircle className="h-5 w-5" aria-hidden="true" />
+          <MessageCircle className="h-4 w-4" aria-hidden="true" />
           Send Enquiry via WhatsApp
         </button>
         <p className="text-xs text-muted">

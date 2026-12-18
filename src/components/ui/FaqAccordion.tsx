@@ -9,14 +9,14 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white shadow-sm">
+    <div className="divide-y divide-slate-200 border-y border-slate-200">
       {items.map((item, idx) => {
         const isOpen = openIndex === idx;
         const panelId = `faq-panel-${idx}`;
         const buttonId = `faq-button-${idx}`;
 
         return (
-          <div key={item.question} className="px-5 py-1 sm:px-7">
+          <div key={item.question}>
             <h3>
               <button
                 id={buttonId}
@@ -24,23 +24,15 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpenIndex(isOpen ? null : idx)}
-                className="flex w-full items-center justify-between gap-4 py-5 text-left font-heading text-base font-bold text-navy transition-colors hover:text-royal sm:text-lg"
+                className="flex w-full items-center justify-between gap-4 py-4.5 text-left font-heading text-base font-semibold text-navy transition-colors hover:text-royal sm:py-5"
               >
                 <span>{item.question}</span>
-                <span
-                  className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
-                    isOpen
-                      ? "border-navy bg-navy text-white"
-                      : "border-slate-200 bg-surface text-navy"
+                <ChevronDown
+                  className={`h-4 w-4 shrink-0 text-muted transition-transform duration-200 ${
+                    isOpen ? "rotate-180 text-royal" : ""
                   }`}
-                >
-                  <ChevronDown
-                    className={`h-4 w-4 transition-transform duration-200 ${
-                      isOpen ? "rotate-180" : ""
-                    }`}
-                    aria-hidden="true"
-                  />
-                </span>
+                  aria-hidden="true"
+                />
               </button>
             </h3>
             <AnimatePresence initial={false}>
@@ -52,10 +44,10 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                   initial={{ opacity: 0, height: 0 }}
                   animate={{ opacity: 1, height: "auto" }}
                   exit={{ opacity: 0, height: 0 }}
-                  transition={{ duration: 0.22, ease: "easeInOut" }}
+                  transition={{ duration: 0.2, ease: "easeInOut" }}
                   className="overflow-hidden"
                 >
-                  <p className="pb-5 pr-8 text-sm leading-relaxed text-muted sm:text-base">
+                  <p className="pb-5 pr-6 text-sm leading-relaxed text-muted">
                     {item.answer}
                   </p>
                 </m.div>

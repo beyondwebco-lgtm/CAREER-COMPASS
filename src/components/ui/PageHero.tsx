@@ -17,33 +17,19 @@ export function PageHero({
   children,
 }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-navy py-14 text-white sm:py-20">
-      {/* Subtle geometric compass backdrop */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full border border-royal/30 opacity-40"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-12 -top-12 h-72 w-72 rounded-full border border-dashed border-gold/25 opacity-50"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(22,73,163,0.28),transparent_55%)]"
-      />
-
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="bg-navy py-12 text-white sm:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <BreadcrumbNav items={breadcrumbs} theme="dark" />
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-gold">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">
           {eyebrow}
         </p>
-        <h1 className="mt-3 max-w-4xl font-heading text-[1.75rem] font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
+        <h1 className="mt-2.5 max-w-3xl font-heading text-2xl font-bold leading-tight tracking-tight text-white sm:text-4xl">
           {title}
         </h1>
-        <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
           {description}
         </p>
-        {children && <div className="mt-8">{children}</div>}
+        {children && <div className="mt-7">{children}</div>}
       </div>
     </section>
   );

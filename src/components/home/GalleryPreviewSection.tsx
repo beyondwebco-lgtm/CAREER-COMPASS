@@ -7,28 +7,30 @@ import { MediaGallery } from "@/components/gallery/MediaGallery";
 import { FadeInSection } from "@/components/ui/MotionPrimitives";
 
 export function GalleryPreviewSection() {
-  const featuredMedia = GALLERY_ITEMS.filter(
+  const promotionalMedia = GALLERY_ITEMS.filter(
     (item) =>
       item.category === "Promotional Materials" ||
       item.category === "Promotions"
   );
+  // Keep homepage light by highlighting the 6 most recent additions; full archive lives on /gallery
+  const recentHighlights = promotionalMedia.slice(-6).reverse();
 
   return (
-    <section className="bg-white py-16 sm:py-20 lg:py-24">
+    <section className="border-b border-slate-100 bg-slate-50/60 py-14 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <FadeInSection>
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <SectionHeading
-              eyebrow="Media & Highlights"
-              title="Gallery & Brand Showcase"
-              description="Explore official posters, educational awareness materials, and brand highlights. Click any card for full-screen preview with keyboard navigation."
+              eyebrow="Highlights"
+              title="Gallery"
+              description="Recent sessions, recognitions, and educational outreach moments."
               align="left"
             />
             <Link
               href="/gallery"
-              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-royal transition-colors hover:text-navy"
+              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-royal transition-colors hover:text-navy"
             >
-              <span>Explore Full Gallery</span>
+              <span>View All ({GALLERY_ITEMS.length}) Photos</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
@@ -36,9 +38,9 @@ export function GalleryPreviewSection() {
 
         <div className="mt-10">
           <MediaGallery
-            items={featuredMedia}
-            showCategoryTabs
-            gridClassName="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+            items={recentHighlights}
+            showCategoryTabs={false}
+            gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
           />
         </div>
       </div>

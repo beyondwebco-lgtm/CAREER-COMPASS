@@ -165,7 +165,7 @@ export function ServiceDetailTemplate({
       </section>
 
       {/* Focus Cards / Pathways */}
-      <section className="bg-surface py-16 sm:py-20">
+      <section className="border-y border-slate-100 bg-slate-50/60 py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow={focusEyebrow}
@@ -173,16 +173,14 @@ export function ServiceDetailTemplate({
             description={focusDescription}
           />
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {focusCards.map((card) => (
               <article
                 key={card.title}
-                className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-all hover:border-royal/30 hover:shadow-md"
+                className="flex flex-col rounded-xl border border-slate-200/80 bg-white p-5 transition-colors hover:border-slate-300"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-gold">
-                  <DynamicIcon name={card.iconName} className="h-5 w-5" />
-                </div>
-                <h3 className="mt-4 font-heading text-lg font-bold text-navy">
+                <DynamicIcon name={card.iconName} className="h-5 w-5 text-royal" />
+                <h3 className="mt-4 font-heading text-base font-bold text-navy sm:text-lg">
                   {card.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -192,7 +190,7 @@ export function ServiceDetailTemplate({
                   <ul className="mt-4 space-y-1.5 border-t border-slate-100 pt-3 text-xs font-medium text-ink">
                     {card.points.map((pt) => (
                       <li key={pt} className="flex items-start gap-2">
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal" />
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-royal/70" />
                         <span>{pt}</span>
                       </li>
                     ))}

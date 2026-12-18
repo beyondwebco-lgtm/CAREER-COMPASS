@@ -28,7 +28,7 @@ export default function GalleryPage() {
         description="Authentic certifications and official promotional materials featuring Lakshmi Prasad K S. Click any item to open the full-screen viewer with keyboard arrow navigation."
       />
 
-      <section className="bg-surface py-16 sm:py-20">
+      <section className="bg-slate-50/60 py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <MediaGallery />
         </div>

@@ -5,12 +5,9 @@ import { AboutConsultantSection } from "@/components/home/AboutConsultantSection
 import { ServicesSection } from "@/components/home/ServicesSection";
 import { PathwaysSection } from "@/components/home/PathwaysSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
-import { WhyChooseSection } from "@/components/home/WhyChooseSection";
 import { CertificationsPreviewSection } from "@/components/home/CertificationsPreviewSection";
 import { SpeakingWorkshopsSection } from "@/components/home/SpeakingWorkshopsSection";
 import { GalleryPreviewSection } from "@/components/home/GalleryPreviewSection";
-import { MissionVisionSection } from "@/components/home/MissionVisionSection";
-import { SocialMediaSection } from "@/components/home/SocialMediaSection";
 import { FaqSection } from "@/components/home/FaqSection";
 import { ConsultationSection } from "@/components/home/ConsultationSection";
 import { createPageMetadata } from "@/lib/seo";
@@ -38,12 +35,9 @@ export default function HomePage() {
       <ServicesSection />
       <PathwaysSection />
       <ProcessSection />
-      <WhyChooseSection />
       <CertificationsPreviewSection />
       <SpeakingWorkshopsSection />
       <GalleryPreviewSection />
-      <MissionVisionSection />
-      <SocialMediaSection />
       <FaqSection />
       <ConsultationSection />
     </>

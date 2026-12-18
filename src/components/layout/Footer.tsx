@@ -27,9 +27,8 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-navy pb-24 text-white md:pb-0">
-      <div className="border-t-4 border-gold/90">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+    <footer className="border-t border-slate-800 bg-navy pb-24 text-white md:pb-0">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {/* Column 1 */}
             <div className="space-y-4">
@@ -175,9 +174,8 @@ export function Footer() {
                 Terms and Conditions
               </Link>
             </div>
-            <p className="text-slate-300">{SITE_CONFIG.developerCredit}</p>
+            <p className="text-slate-400">{SITE_CONFIG.developerCredit}</p>
           </div>
-        </div>
       </div>
     </footer>
   );

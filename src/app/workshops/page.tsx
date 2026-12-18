@@ -124,18 +124,16 @@ export default function WorkshopsPage() {
             description="Every workshop can be customized to your institution's grade levels, academic calendar, and educational objectives."
           />
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {WORKSHOP_MODULES.map((mod) => {
               const Icon = mod.icon;
               return (
                 <div
                   key={mod.title}
-                  className="flex flex-col rounded-2xl border border-slate-200 bg-surface/60 p-6 transition-all hover:border-royal/30 hover:bg-white hover:shadow-md"
+                  className="flex flex-col rounded-xl border border-slate-200/80 bg-white p-5 transition-colors hover:border-slate-300"
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-gold">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
-                  </div>
-                  <h2 className="mt-4 font-heading text-lg font-bold text-navy">
+                  <Icon className="h-5 w-5 text-royal" aria-hidden="true" />
+                  <h2 className="mt-4 font-heading text-base font-bold text-navy">
                     {mod.title}
                   </h2>
                   <p className="mt-2 text-sm leading-relaxed text-muted">
